@@ -43,7 +43,7 @@ TODO: Finish more troubleshooting/tips.
 ## Pure Data (PD) Patches
 [Pure Data](https://puredata.info/) patches are available to communicate with various control surfaces. Obviously we don't own every controller, so you can follow the patch examples and this document to create your own PD patch for your own controller if it is not available here. 
 
-+ **Launchpad**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/blob/master/pd/trigSeq64_Launchpad.pd) [[Instructions]](#launchpad-pd-patch)
++ **Launchpad**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.1/trigSeq64_Launchpad.pd) [[Instructions]](#launchpad-pd-patch)
    Use this with **trigSeq64**.  This patch has been tested with the original Launchpad (MK 1). 
 
    For more information about Launchpad, visit: (https://www.ableton.com/en/products/controllers/launchpad/).
@@ -64,7 +64,7 @@ TODO: Finish more troubleshooting/tips.
 This particular patch and controller are best suited for the trigSeq64.
 
 **PurrData Setup**
-1. Download the PD patch [trigSeq64_Launchpad.pd](https://github.com/j4s0n-c/trowaSoft-VCV/blob/master/pd/trigSeq64_Launchpad.pd) (or look in the trowaSoft plugin directory, in the folder "pd" and find the patch).
+1. Download the PD patch [trigSeq64_Launchpad.pd](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.1/trigSeq64_Launchpad.pd) (or look in the trowaSoft plugin directory, in the folder "pd" and find the patch).
 2. Open the patch in PurrData.
 3. [PurrData] Change the IP Address (if needed). If you are running it on the same computer as VCV Rack, it will be 127.0.0.1 and you do not have to change anything.
    Otherwise this is the IP address of the computer that is running VCV Rack.
