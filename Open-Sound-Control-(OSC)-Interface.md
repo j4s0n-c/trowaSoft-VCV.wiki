@@ -1,4 +1,4 @@
-# Open Sound Control (OSC) Interface
+# trowaSoft Sequencer OSC Interface
 The trowaSoft sequencers (trigSeq, trigSeq64, and voltSeq) can be controlled and send feedback via OSC. The namespace is `tsseq`. Currently, each sequencer instance must use different ports. In the future, sequencers may be allowed to use the same ports to listen to and talk to the same end point.
 
 OSC functionality provided by [oscpack](http://www.rossbencina.com/code/oscpack) library. For more information about OSC, please visit [opensoundcontrol.org](http://opensoundcontrol.org/).
