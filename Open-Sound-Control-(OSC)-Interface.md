@@ -106,7 +106,7 @@ The following messages will be sent from the sequencer. In general, messages wil
 | Send Internal step clock tick or External clock pulse | Done | /tsseq/clock | int step | Clock tick / step increment (from internal clock or external clock). | New step # sent (0-15 or 0-63) |
 | Sequencer RESET button click | Done | /tsseq/reset | “bang” | Reset button clicked or signal received. |  |
 | Send Current Playing Pattern | Done | /tsseq/play/pat | int pattern | Playing pattern # changed. | Pattern 0-63 |
-| Send Current BPM | Done | /tsseq/bpm | float bpm, int divisorId | Tempo changed | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16. The sequencer will send the BPM value (not the tempo value) for display purposes in BPM. |
+| Send Current BPM | Done | /tsseq/bpm | float bpm, int divisorId | Tempo changed | divisorId: 0:1/4, 1:1/8, 2:1/8T, 3:1/16. The sequencer will send the BPM value (not the tempo value) for display purposes in BPM. |
 | Send BPM Divisor | Done | /tsseq/bpmnote | int divisorId | BPM display changed | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16 |
 | Send Step Value | Done | /tsseq/step | int step, float value, int pattern, int channel | Step value changed | Value: trigSeq sends 0 or 1; voltSeq sends -10 to +10. |
 | Send Current Length | Done | /tsseq/play/len | int stepLength | Step length (play length) changed. | Length is 1 to numSteps (numSteps has a maximum of 16 for trigSeq and voltSeq; maximum of 64 for trigSeq64). |
