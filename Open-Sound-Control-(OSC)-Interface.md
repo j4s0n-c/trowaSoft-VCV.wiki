@@ -91,7 +91,7 @@ This particular patch and controller are best suited for the trigSeq64.
 | **fx** | **(user 1)** | Set Play Length | Hold down **(user 1)** and press a Pad to set the Play Length. |
 | **user** | **(user 2)** | Set Play Pattern | Hold down **(user 2)** and press a Pad to select the Pattern to play. |
 | **mixer** | **(mixer)** | Set Edit Pattern / Edit Channel (9-16) | Hold down **(mixer)** and press a Pad to select the Edit Pattern. Hold down **(mixer)** and press a RHS button to set the Edit Channel (9-16). |
-| **RHS buttons (8)** | **(|>)** | Set Edit Channel | Set Edit Channel to 1-8. Hold down **(mixer)** button at the same time for 9-16. |
+| **RHS buttons (8)** | **(&#124;>)** | Set Edit Channel | Set Edit Channel to 1-8. Hold down **(mixer)** button at the same time for 9-16. |
 | **Pad buttons** | **[ ]** | Step / Length / Pattern | By default, turns on/off step for current Edit Channel. With a function key, will set the Playhead, Play Length, or Edit Pattern. |
 
  
