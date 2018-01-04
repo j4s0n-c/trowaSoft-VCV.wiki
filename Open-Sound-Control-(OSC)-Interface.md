@@ -11,7 +11,9 @@ Please report bugs or give feedback on the OSC interface on the [Github Issue Tr
    + [Starting OSC](#starting-osc)
    + [Stopping OSC](#stopping-osc)
 + [Troubleshooting](#troubleshooting)
-+ [Purr-Data [PD] Patches](#purr-data-pd-patches)
++ [Purr-Data [PD] Patches](#purr-data-pd-patches) - Currently Launchpad and Maschine are available.
+   + [General Purr-Data Setup](#general-purr-data-setup)
+   + [Launchpad PD Patch Setup](#launchpad-pd-patch)
 + [Sequencer Output OSC Messages](#sequencer-output-osc-messages)
 + [Sequencer Input OSC Messages](#sequencer-input-osc-messages)
 
@@ -44,13 +46,25 @@ TODO: Finish more troubleshooting/tips.
 ## Purr-Data (PD) Patches
 [Purr-Data](https://puredata.info/downloads/purr-data) patches are available to communicate with various control surfaces. Obviously we don't own every controller, so you can follow the patch examples and this document to create your own PD patch for your own controller if it is not available here. 
 
+If you cannot find a file, please also check [geekasaurusrex.net](http://www.geekasaurusrex.net/page/trowaSoft-Sequencer-Modules-for-VCV-Rack.aspx#downloads) as that page may be more up to date.
+
 + **Launchpad**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.1/trigSeq64_Launchpad.pd) [[Instructions]](#launchpad-pd-patch)
+
    Use this with **trigSeq64**.  This patch has been tested with the original Launchpad (MK 1). 
 
    For more information about Launchpad, visit: (https://www.ableton.com/en/products/controllers/launchpad/).
 
    TODO: Map the trigSeq (16-step) to Launchpad with 4 channels showing at a time.
-+ **Maschine** (MK 1): ((Coming soon)).  
++ **Maschine**: [[Download file]](http://www.geekasaurusrex.net/file.axd?file=2018%2f1%2ftrigSeq_Maschine.pd)
+
+   Use this with **trigSeq** (16-step).  This patch has been tested with the original Maschine (MK 1). 
+
+   For Maschine, you will need not only the PD patch, but the layout file.
+
+   **Controller Layout Files (for Maschine)**:
+   - **MK1**: [trigSeq.ncm](http://www.geekasaurusrex.net/file.axd?file=2018%2f1%2ftrigSeq.ncm)
+   - **MK2**: [trigSeq_mk2.ncm2](http://www.geekasaurusrex.net/file.axd?file=2018%2f1%2ftrigSeq_mk2.ncm2)   
+
    For more information about Maschine, visit: (https://www.native-instruments.com/en/products/maschine/production-systems/maschine/).
 + **TouchOSC**: ((Coming soon)). 
    For more information about TouchOSC, visit: (https://hexler.net/software/touchosc) (available for iOS and Android).
