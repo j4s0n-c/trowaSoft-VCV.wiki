@@ -11,7 +11,7 @@ Please report bugs or give feedback on the OSC interface on the [Github Issue Tr
    + [Starting OSC](#starting-osc)
    + [Stopping OSC](#stopping-osc)
 + [Troubleshooting](#troubleshooting)
-+ [Pure Data [PD] Patches](#pure-data-pd-patches)
++ [Purr-Data [PD] Patches](#purr-data-pd-patches)
 + [Sequencer Output OSC Messages](#sequencer-output-osc-messages)
 + [Sequencer Input OSC Messages](#sequencer-input-osc-messages)
 
@@ -40,8 +40,8 @@ If the sequencer has problems connecting:
 
 TODO: Finish more troubleshooting/tips.
 
-## Pure Data (PD) Patches
-[Pure Data](https://puredata.info/) patches are available to communicate with various control surfaces. Obviously we don't own every controller, so you can follow the patch examples and this document to create your own PD patch for your own controller if it is not available here. 
+## Purr-Data (PD) Patches
+[Purr-Data](https://puredata.info/downloads/purr-data) patches are available to communicate with various control surfaces. Obviously we don't own every controller, so you can follow the patch examples and this document to create your own PD patch for your own controller if it is not available here. 
 
 + **Launchpad**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.1/trigSeq64_Launchpad.pd) [[Instructions]](#launchpad-pd-patch)
    Use this with **trigSeq64**.  This patch has been tested with the original Launchpad (MK 1). 
@@ -54,8 +54,8 @@ TODO: Finish more troubleshooting/tips.
 + **TouchOSC**: ((Coming soon)). 
    For more information about TouchOSC, visit: (https://hexler.net/software/touchosc) (available for iOS and Android).
 
-### General Pure Data Setup
-1. Download and install [PurrData](https://puredata.info/downloads/purr-data) for your platform from the releases page: https://github.com/agraef/purr-data/releases.
+### General Purr-Data Setup
+1. Download and install [Purr-Data](https://puredata.info/downloads/purr-data) for your platform from the releases page: https://github.com/agraef/purr-data/releases.
 2. You can now either use an existing PD patch or create your own (you can follow the Launchpad PD patch as an example).
 3. Set up the IP address, input port, and output port in the patch.
 4. Enable OSC on a trowaSoft sequencer (set up the IP and ports).
