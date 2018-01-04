@@ -37,6 +37,7 @@ To start using OSC on the sequencer, you will need to know the IP Address of the
 If the sequencer has problems connecting:
 1. Check that you are not already using the same port on another sequencer. Currently, each sequencer will capture its own listening port so two sequencers cannot share :(.
 2. Check the client/host device is on the same network.
+3. Check that the ports are not blocked by a firewall.
 
 TODO: Finish more troubleshooting/tips.
 
@@ -86,12 +87,13 @@ This particular patch and controller are best suited for the trigSeq64.
 | **view** | **(v)** | N/A – Not yet mapped |  |
 | **page left** | **(<)** | Reset |  |
 | **page right** | **(>)** | Play/Pause |  |
-| **inst** | **(session)** | Jump to step | Hold down **(session)** and press a Pad to jump to move the playhead to that step. |
-| **fx** | **(user 1)** | Set Play Length | Hold down **(user 1)** and press a Pad set the Play Length. |
-| **user** | **(user 2)** | Set Play Pattern | Hold down **(user 2)** and press a Pad select the Pattern to play. |
-| **mixer** | **(mixer)** | Set Edit Pattern / Edit Channel (9-16) | Hold down **(mixer)** and press a Pad select the Edit Pattern. Hold down **(mixer)** and press a RHS button to set the Edit Channel (9-16). |
-| **RHS buttons (8)** | **(&#124;>)** | Set Edit Channel | Set Edit Channel to 1-8. Hold down **(mixer)** button at the same time for 9-16. |
-| **Pad buttons** | **[ ]** | Step / Length / Pattern | By default, turns on/off step for current Edit Channel. With a function key, will set the Playhead, Play Length, or Edit Channel. |
+| **inst** | **(session)** | Jump to step | Hold down **(session)** and press a Pad to move the playhead to that step. |
+| **fx** | **(user 1)** | Set Play Length | Hold down **(user 1)** and press a Pad to set the Play Length. |
+| **user** | **(user 2)** | Set Play Pattern | Hold down **(user 2)** and press a Pad to select the Pattern to play. |
+| **mixer** | **(mixer)** | Set Edit Pattern / Edit Channel (9-16) | Hold down **(mixer)** and press a Pad to select the Edit Pattern. Hold down **(mixer)** and press a RHS button to set the Edit Channel (9-16). |
+| **RHS buttons (8)** | **(|>)** | Set Edit Channel | Set Edit Channel to 1-8. Hold down **(mixer)** button at the same time for 9-16. |
+| **Pad buttons** | **[ ]** | Step / Length / Pattern | By default, turns on/off step for current Edit Channel. With a function key, will set the Playhead, Play Length, or Edit Pattern. |
+
  
 
 ## Sequencer Output OSC Messages
@@ -120,6 +122,7 @@ The sequencer will respond to the following messages.
 
 **NOTE:** In general, numbering of items is 0-based. For example `step` starts at 0 for the first step and goes from 0 to 63 for a trigSeq64.
 
+TODO: Copy & Paste functions.
 
 | Function | Status | Address | Parameters | Event Trigger | Notes |
 | -------- | ------ | ------- | ---------- | ------------- | ----- |
