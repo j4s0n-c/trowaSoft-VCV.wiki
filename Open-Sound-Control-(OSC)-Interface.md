@@ -116,20 +116,20 @@ The following messages will be sent from the sequencer. In general, messages wil
 **NOTE:** In general, numbering of items is 0-based. For example `step` starts at 0 for the first step and goes from 0 to 63 for a trigSeq64.
 
 
-| Function | Status | Address | Parameters | Event Trigger | Notes |
-| -------- | ------ | ------- | ---------- | ------------- | ----- |
-| Send Play State (Playing/Paused) | Done | /tsseq/play/state | int playing | Play state changed. | 0:Pause, 1:On |
-| Send Internal step clock tick or External clock pulse | Done | /tsseq/clock | int step | Clock tick / step increment (from internal clock or external clock). | New step # sent (0-15 or 0-63) |
-| Sequencer RESET button click | Done | /tsseq/reset | “bang” | Reset button clicked or signal received. |  |
-| Send Current Playing Pattern | Done | /tsseq/play/pat | int pattern | Playing pattern # changed. | Pattern 0-63 |
-| Send Current BPM | Done | /tsseq/bpm | float bpm, int divisorId | Tempo changed | divisorId: 0:1/4, 1:1/8, 2:1/8T, 3:1/16. The sequencer will send the BPM value (not the tempo value) for display purposes in BPM. |
-| Send BPM Divisor | Done | /tsseq/bpmnote | int divisorId | BPM display changed | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16 |
-| Send Step Value | Done | /tsseq/step | int step, float value, int pattern, int channel | Step value changed | Value: trigSeq sends 0 or 1; voltSeq sends -10 to +10. |
-| Send Current Length | Done | /tsseq/play/len | int stepLength | Step length (play length) changed. | Length is 1 to numSteps (numSteps has a maximum of 16 for trigSeq and voltSeq; maximum of 64 for trigSeq64). |
-| Send Current Output Mode (TRIG, RTRIG, GATE) or (VOLT, NOTE, PATT) | Done | /tsseq/play/omode | int modeId | Output mode changed | trigSeq: (0:TRIG, 1:RTRG, 2:GATE;) or voltSeq: (0:VOLT, 1:NOTE, 2:PATT). |
-| Send Current Edit Pattern | Done | /tsseq/edit/pat | int pattern | Current Pattern being edited has changed. | Pattern 0-63 |
-| Send Current Edit Channel | Done | /tsseq/edit/ch | int channel | Current Channel being edited has changed. | Channel 0-15 |
-| Send Mode (Edit, Performance) |  | /tsseq/mode | int mode | Current Performance Mode changed. | 0: Edit, 1: Performance. Currently the Sequencer GUIs have no way to set this, it is only settable via OSC. |
+| Function | Address | Parameters | Event Trigger | Notes |
+| -------- | ------- | ---------- | ------------- | ----- |
+| Send Play State<br />(Playing/Paused) | /tsseq/play/state | int playing | Play state changed. | 0:Pause, 1:On |
+| Send Internal Step Clock Tick<br />or External Clock Pulse | /tsseq/clock | int step | Clock tick / step increment (from internal clock or external clock). | New step # sent (0-15 or 0-63) |
+| Sequencer Reset | /tsseq/reset | “bang” | Reset button clicked or signal received. |  |
+| Send Current Playing Pattern | /tsseq/play/pat | int pattern | Playing pattern # changed. | Pattern **1-64** (for direct display, it is 1-based). |
+| Send Current BPM | /tsseq/bpm | float bpm, int divisorId | Tempo changed | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16.<br />The sequencer will send the BPM value (not the tempo value) for display purposes in BPM. |
+| Send BPM Divisor | /tsseq/bpmnote | int divisorId | BPM display changed | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16 |
+| Send Step Value | /tsseq/step | int step, float value, int pattern, int channel | Step value changed | Value: trigSeq sends 0 or 1; voltSeq sends -10 to +10. |
+| Send Current Length | /tsseq/play/len | int stepLength | Step length (play length) changed. | Length is 1 to numSteps (numSteps has a maximum of 16 for trigSeq and voltSeq; maximum of 64 for trigSeq64). |
+| Send Current Output Mode<br />(TRIG, RTRIG, GATE)<br />or (VOLT, NOTE, PATT) | /tsseq/play/omode | int modeId | Output mode changed | trigSeq: (0:TRIG, 1:RTRG, 2:GATE;)<br />or voltSeq: (0:VOLT, 1:NOTE, 2:PATT). |
+| Send Current Edit Pattern | /tsseq/edit/pat | int pattern | Current Pattern being edited has changed. | Pattern **1-64** (for direct display, it is 1-based). |
+| Send Current Edit Channel | /tsseq/edit/ch | int channel | Current Channel being edited has changed. | Channel **1-16** (for direct display, it is 1-based) |
+| Send Mode<br />(Edit, Performance) | /tsseq/mode | int mode | Current Performance Mode changed. | 0: Edit, 1: Performance.<br />Currently the Sequencer GUIs have no way to set this, it is only settable via OSC. |
 
 ## Sequencer Input OSC Messages
 The sequencer will respond to the following messages. 
@@ -138,21 +138,22 @@ The sequencer will respond to the following messages.
 
 TODO: Copy & Paste functions.
 
-| Function | Status | Address | Parameters | Event Trigger | Notes |
-| -------- | ------ | ------- | ---------- | ------------- | ----- |
-| Set Play State | Done | /tsseq/play/state/set | int value | Set the Play/Running state. | 0:Pause, 1:On |
-| Toggle Play/Pause | Done | /tsseq/play/state/tog | -NONE- | Toggle the Play/Running state. | Toggle the playing state on or off |
-| Reset | Done | /tsseq/reset/set | -NONE- | Reset the sequencer (same as hitting the Reset button or getting a Reset signal). | Reset the sequencer to index 0. |
-| Change Playing Pattern | Done | /tsseq/play/pat/set | int pattern | Set the currently playing Pattern. | Pattern 0-63 |
-| Set BPM | Done | /tsseq/play/bpm/set | float tempo | Set the current tempo (0-1). | Send 0 to 1 |
-| Set BPM Note | Done | /tsseq/play/bpmnote/set | int divisorId | Set the current BPM display. | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16 |
-| Add to the BPM Note Index (selection) | Done | /tsseq/play/bpmnote/add | int addIx | Increment or decrement in the BPM display note list. | Jump this many in the BPM Note list (i.e. +1 to go to the next, -1 to go to the previous) |
-| Change Step Length | Done | /tsseq/play/len/set | int step | Set the playing step length. | Set the length (1 to numSteps) |
-| Set Ouput Mode (TRIG, RTRIG, GATE) or (VOLT, NOTE, PATT) | Done | /tsseq/play/omode/set | int modeId | Set the Output Mode | trigSeq: (0:TRIG, 1:RTRG, 2:GATE;) or voltSeq: (0:VOLT, 1:NOTE, 2:PATT). |
-| Change Edit Pattern | Done | /tsseq/edit/pat/set | int pattern | Set the currently editing Pattern. | Pattern 0-63 |
-| Change Edit Channel | Done | /tsseq/edit/ch/set | int channel | Set the currently editing Channel. | Channel 0-15 |
-| Set the Step Value | Done | /tsseq/edit/step/set | int step, float value, (opt) int pattern, (opt) int channel | Set the value for the step. | step starts at 0 (i.e. 0-15 or 0-63) and the value is the value to set it to. trigSeq only accepts 0 or 1. voltSeq accepts -10 to +10. The pattern and channel may also be supplied otherwise they will apply to the pattern & channel currently being edited (shown) on the sequencer. |
-| Toggle Edit Step | Done | /tsseq/edit/step/tog | int step, (opt) float value, (opt) int pattern, (opt) int channel | Toggle the value for the step. | Toggle the current value at the given step. For trigSeq, toggles on/off. For voltSeq, may multiply value by -1. |
-| Jump to Step Number (playing) | Done | /tsseq/play/step/set | int step | Jump the play head to this step number. | step starts at 0 (i.e. 0-15 or 0-63). **NOTE:** The currently playing step is allowed to finish, but the next tick plays this step. |
-| Set Mode (Edit, Performance) | Done | /tsseq/mode/set | int mode | Set the Performance mode. | 0: Edit, 1: Performance. Currently the Sequencer GUIs have no way to set this, it is only settable via OSC. |
-| Toggle Mode (Edit, Performance) | Done – Needs to send reload | /tsseq/mode/tog | -NONE- | Toggle the Performance mode. |  |
+| Function | Address | Parameters | Event Trigger | Notes |
+| -------- | ------- | ---------- | ------------- | ----- |
+| Set Play State | /tsseq/play/state/set | int value | Set the Play/Running state. | 0:Pause, 1:On |
+| Toggle Play/Pause | /tsseq/play/state/tog | -NONE- | Toggle the Play/Running state. | Toggle the playing state on or off |
+| Reset | /tsseq/reset/set | -NONE- | Reset the sequencer (same as hitting the Reset button or getting a Reset signal). | Reset the sequencer to index 0. |
+| Change Playing Pattern | /tsseq/play/pat/set | int pattern | Set the currently playing Pattern. | Pattern 0-63 |
+| Set BPM | /tsseq/play/bpm/set | float tempo | Set the current tempo (0-1). | Send 0 to 1 |
+| Set BPM Note | /tsseq/play/bpmnote/set | int divisorId | Set the current BPM display. | divisorId: 0:1/4, 1:1/8, 1:1/8T, 2:1/16 |
+| Add to the BPM Note Index (selection) | /tsseq/play/bpmnote/add | int addIx | Increment or decrement in the BPM display note list. | Jump this many in the BPM Note list (i.e. +1 to go to the next, -1 to go to the previous) |
+| Change Step Length | /tsseq/play/len/set | int step | Set the playing step length. | Set the length (1 to numSteps) |
+| Set Ouput Mode<br />(TRIG, RTRIG, GATE)<br />or (VOLT, NOTE, PATT) | /tsseq/play/omode/set | int modeId | Set the Output Mode | trigSeq: (0:TRIG, 1:RTRG, 2:GATE;)<br />or voltSeq: (0:VOLT, 1:NOTE, 2:PATT). |
+| Change Edit Pattern | /tsseq/edit/pat/set | int pattern | Set the currently editing Pattern. | Pattern 0-63 |
+| Change Edit Channel | /tsseq/edit/ch/set | int channel | Set the currently editing Channel. | Channel 0-15 |
+| Set the Step Value | /tsseq/edit/step/set | int step, float value, (opt) int pattern, (opt) int channel | Set the value for the step. | step starts at 0 (i.e. 0-15 or 0-63) and the value is the value to set it to.<br />trigSeq only accepts 0 or 1. <br />voltSeq accepts -10 to +10.<br />The pattern and channel may also be supplied otherwise they will apply to the pattern & channel currently being edited (shown) on the sequencer. |
+| Toggle Edit Step | /tsseq/edit/step/tog | int step, (opt) float value, (opt) int pattern, (opt) int channel | Toggle the value for the step. | Toggle the current value at the given step.<br />For trigSeq, toggles on/off.<br />For voltSeq, may multiply value by -1. |
+| Jump to Step Number (playing) | /tsseq/play/step/set | int step | Jump the play head to this step number. | step starts at 0 (i.e. 0-15 or 0-63).<br />**NOTE:** The currently playing step is allowed to finish, but the next tick plays this step. |
+| Set Mode<br />(Edit, Performance) | /tsseq/mode/set | int mode | Set the Performance mode. | 0: Edit, 1: Performance.<br />Currently the Sequencer GUIs have no way to set this, it is only settable via OSC. |
+| Toggle Mode<br />(Edit, Performance) | /tsseq/mode/tog | -NONE- | Toggle the Performance mode. |  |
+
