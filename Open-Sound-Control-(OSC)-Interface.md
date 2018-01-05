@@ -116,8 +116,8 @@ The following messages will be sent from the sequencer. In general, messages wil
 **NOTE:** In general, numbering of items is 0-based. For example `step` starts at 0 for the first step and goes from 0 to 63 for a trigSeq64.
 
 
-| Function | Address | Parameters | Event Trigger | Notes |
-| -------- | ------- | ---------- | ------------- | ----- |
+| Function | Address | Parameters | Event Trigger | Notes           |
+| -------- | ------- | ---------- | ------------- | --------------- |
 | Send Play State<br />(Playing/Paused) | /tsseq/play/state | int playing | Play state changed. | 0:Pause, 1:On |
 | Send Internal Step Clock Tick<br />or External Clock Pulse | /tsseq/clock | int step | Clock tick / step increment (from internal clock or external clock). | New step # sent (0-15 or 0-63) |
 | Sequencer Reset | /tsseq/reset | “bang” | Reset button clicked or signal received. |  |
@@ -138,8 +138,8 @@ The sequencer will respond to the following messages.
 
 TODO: Copy & Paste functions.
 
-| Function | Address | Parameters | Event Trigger | Notes |
-| -------- | ------- | ---------- | ------------- | ----- |
+| Function | Address | Parameters | Event Trigger | Notes           |
+| -------- | ------- | ---------- | ------------- | --------------- |
 | Set Play State | /tsseq/play/state/set | int value | Set the Play/Running state. | 0:Pause, 1:On |
 | Toggle Play/Pause | /tsseq/play/state/tog | -NONE- | Toggle the Play/Running state. | Toggle the playing state on or off |
 | Reset | /tsseq/reset/set | -NONE- | Reset the sequencer (same as hitting the Reset button or getting a Reset signal). | Reset the sequencer to index 0. |
