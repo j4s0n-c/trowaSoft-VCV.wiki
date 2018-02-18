@@ -91,6 +91,9 @@ If you cannot find a file, please also check [geekasaurusrex.net](http://www.gee
 
    Use this with **trigSeq** (16-step) and a **voltSeq**.  This patch has been tested with Midi Fighter Twister.
 
+   **Controller Layout File (optional)**: Makes first page on MF black on black so the LED feedback works properly
+   [trowaSoft_MIDI_Fighter_Twister.mfs](http://www.geekasaurusrex.net/file.axd?file=2018%2f2%2ftrowaSoft_MIDI_Fighter_Twister.mfs) 
+
    For more information about Midi Fighter Twister, visit: (http://www.midifighter.com/#twister-features).
 
 
