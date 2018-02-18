@@ -5,7 +5,7 @@ OSC functionality provided by [oscpack](http://www.rossbencina.com/code/oscpack)
 
 This feature is available as of v0.5.5.1. **This interface is an alpha and will likely change as we figure out how best to integrate OSC.** 
 
-It has had a major rework in v0.5.5.2 in order to work with Touch OSC.
+It has had a major rework in v0.5.5.2 in order to work **directly** with Touch OSC (no PD patch required).
 
 Please report bugs or give feedback on the OSC interface on the [Github Issue Tracker](https://github.com/j4s0n-c/trowaSoft-VCV/issues). 
 
@@ -50,14 +50,16 @@ TODO: Finish more troubleshooting/tips.
 ## OSC Client Files
 Some development has been done for using OSC clients on Android/iOS.
 
-+ **TouchOSC**: Download file: [[v0.5.5.2]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trowaSoft_Sequencer_Control_Horiz.touchosc)
++ **Touch OSC**: Download file: [[v0.5.5.2]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trowaSoft_Sequencer_Control_Horiz.touchosc)
 
-   The TouchOSC layout has a tab for **trigSeq**, **trigSeq64**, and **voltSeq**. Currently only one sequencer in VCV can talk to your Touch OSC device at a time though.
+   The Touch OSC layout has a tab for **trigSeq**, **trigSeq64**, and **voltSeq**. Currently only one sequencer in VCV can talk to your Touch OSC device at a time though. 
+
+   **The sequencers work directly with Touch OSC.** You do **NOT** need a PD patch for them. Just select "Touch OSC" from the client drop down list in the sequencer.
    
-   For more information about TouchOSC, visit: (https://hexler.net/software/touchosc) (available for iOS and Android).
+   For more information about Touch OSC, visit: (https://hexler.net/software/touchosc) (available for iOS and Android).
 + **Lemur**: (Coming soon-ish)
 
-   For more information about TouchOSC, visit: (https://liine.net/en/products/lemur/) (available for iOS and Android).
+   For more information about Lemur, visit: (https://liine.net/en/products/lemur/) (available for iOS and Android).
    
 
 ## Purr-Data (PD) Patches
