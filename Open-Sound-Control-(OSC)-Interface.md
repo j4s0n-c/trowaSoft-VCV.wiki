@@ -50,9 +50,11 @@ TODO: Finish more troubleshooting/tips.
 ## OSC Client Files
 Some development has been done for using OSC clients on Android/iOS.
 
-+ **TouchOSC**: Download file: [[v0.5.5.2]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trowaSoft_Sequencer_Control_Horiz.touchosc)
++ **TouchOSC: Note: Please make sure you have updated your TouchOSC app and editor to the latest versions.**(https://hexler.net/software/touchosc#downloads)
 
-   The TouchOSC layout has a tab for **trigSeq**, **trigSeq64**, and **voltSeq**. Currently only one sequencer in VCV can talk to your Touch OSC device at a time though. 
+**Download Layout file:** [[v0.5.5.2]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trowaSoft_Sequencer_Control_Horiz.touchosc)
+
+   The TouchOSC layout has a tab for **trigSeq**, **trigSeq64**, and **voltSeq**. Currently only one sequencer in VCV can talk to your Touch OSC device at a time though.
 
    **The sequencers work directly with TouchOSC.** You do **NOT** need a PD patch for them. Just select "TouchOSC" from the client drop down list in the sequencer.
    
