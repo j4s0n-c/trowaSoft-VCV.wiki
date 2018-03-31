@@ -50,7 +50,9 @@ TODO: Finish more troubleshooting/tips.
 ## OSC Client Files
 Some development has been done for using OSC clients on Android/iOS.
 
-+ **TouchOSC: Note: Please make sure you have updated your TouchOSC app and editor to the latest versions.**(https://hexler.net/software/touchosc#downloads)
+### TouchOSC
+
+**Note: Please make sure you have updated your TouchOSC app and editor to the latest versions.**(https://hexler.net/software/touchosc#downloads)
 
 **Download Layout file:** [[v0.5.5.2]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trowaSoft_Sequencer_Control_Horiz.touchosc)
 
@@ -59,9 +61,12 @@ Some development has been done for using OSC clients on Android/iOS.
    **The sequencers work directly with TouchOSC.** You do **NOT** need a PD patch for them. Just select "TouchOSC" from the client drop down list in the sequencer.
    
    For more information about TouchOSC, visit: (https://hexler.net/software/touchosc) (available for iOS and Android).
-+ **Lemur**: (Coming soon-ish)
 
-   For more information about Lemur, visit: (https://liine.net/en/products/lemur/) (available for iOS and Android).
+### Lemur
+
+(Coming soon-ish)
+
+For more information about Lemur, visit: (https://liine.net/en/products/lemur/) (available for iOS and Android).
    
 
 ## Purr-Data (PD) Patches
