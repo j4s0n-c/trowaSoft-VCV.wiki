@@ -94,12 +94,12 @@ If you cannot find a file, please also check [geekasaurusrex.net](http://www.gee
    - **MK2**: [trigSeq_mk2.ncm2](http://www.geekasaurusrex.net/file.axd?file=2018%2f1%2ftrigSeq_mk2.ncm2)   
 
    For more information about Maschine, visit: (https://www.native-instruments.com/en/products/maschine/production-systems/maschine/).
-+ **Midi Fighter Twister**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trigSeq_voltSeq_MIDI_Fighter_Twister.pd)
++ **Midi Fighter Twister**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.6.1/trigSeq_voltSeq_MIDI_Fighter_Twister_V2.pd)
 
    Use this with **trigSeq** (16-step) and a **voltSeq**.  This patch has been tested with Midi Fighter Twister.
 
    **Controller Layout File (optional)**: Makes first page on MF black on black so the LED feedback works properly
-   [trowaSoft_MIDI_Fighter_Twister.mfs](http://www.geekasaurusrex.net/file.axd?file=2018%2f2%2ftrowaSoft_MIDI_Fighter_Twister.mfs) 
+   [trigSeq_voltSeq_MIDI_Fighter_Twister_V2.mfs](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.6.1/trigSeq_voltSeq_MIDI_Fighter_Twister_V2.mfs) 
 
    For more information about Midi Fighter Twister, visit: (http://www.midifighter.com/#twister-features).
 
