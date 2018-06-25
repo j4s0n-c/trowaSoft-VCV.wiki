@@ -29,11 +29,12 @@ To start using OSC on the sequencer, you will need to know the IP Address of the
 2. By default the IP Address will be set to your local machine (127.0.0.1) and if this is the first instance of a sequencer in OSC mode, the default output port will be 7000 and the default input port will be 7001.
    If these are not correct, then edit the form fields with your desired values (i.e. IP of your iPad if using Touch OSC). Only IPv4 is supported.
 3. Select the OSC client type (Generic or touchOSC).
-4. Press the [ENABLE] button to attempt to start up OSC. The blue message at the top should go from "OSC Not Connected" to showing the connected IP Address and ports. The "**OSC**" button should also light up blue.
+4. If you would like to have the module automatically restore the connection on load from save file, then check the **Auto Con** option. If the connection is active in the save file and this is checked, the module will reconnect when you reload the save.
+5. Press the [ENABLE] button to attempt to start up OSC. The blue message at the bottom should go from "OSC Not Connected" to showing the connected IP Address. The "**OSC**" button should also light up blue.
    If there were any errors connecting then it should state the error in red underneath the IP Address form field.
 
    [[https://github.com/j4s0n-c/trowaSoft-VCV/blob/master/screenshots/trigSeq_OSC_config_02.png]]
-4. Press the "**OSC**" button again to hide the configuration form.
+6. Press the "**OSC**" button again to hide the configuration form.
 
 ### Stopping OSC
 1. Click on the "**OSC**" button to bring up the OSC Configuration form on the top display screen.
