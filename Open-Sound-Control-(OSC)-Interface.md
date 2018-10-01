@@ -84,6 +84,9 @@ If you cannot find a file, please also check [geekasaurusrex.net](http://www.gee
    For more information about Launchpad, visit: (https://www.ableton.com/en/products/controllers/launchpad/).
 
    TODO: Map the trigSeq (16-step) to Launchpad with 4 channels showing at a time.
++ **Launchpad Pro**: Download file [[GitHub]](https://github.com/j4s0n-c/trowaSoft-VCV/blob/master/pd/trigSeq64_LP_Pro_Draft.pd) or from [[geekasaurusrex.net]](http://www.geekasaurusrex.net/file.axd?file=2018%2f7%2ftrigSeq64_LP_Pro_Draft.pd)
+
+   Use this with **trigSeq64**.  This patch has been tested by a user. 
 + **Maschine**: [[Download file]](https://github.com/j4s0n-c/trowaSoft-VCV/releases/download/v0.5.5.2/trigSeq_Maschine.pd)
 
    Use this with **trigSeq** (16-step).  This patch has been tested with the original Maschine (MK 1). 
